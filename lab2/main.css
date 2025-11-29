@@ -1,0 +1,85 @@
+/* Reset mặc định */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Cơ bản */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('_DSC1376.jpg');  /* ảnh nền */
+  background-size: cover;                   /* phủ toàn màn hình */
+  background-repeat: no-repeat;             /* không lặp lại ảnh */
+  background-attachment: fixed;             /* cố định khi cuộn trang */
+  background-position: center;              /* canh giữa ảnh */
+  color: #333;
+  line-height: 1.6;
+}
+
+
+/* Header */
+header {
+  background-color: #1cb9ed;
+  color: white;
+  text-align: center;
+  padding: 50px 0;
+}
+
+/* Navigation */
+nav {
+  background-color: #eb7575;
+  text-align: center;
+  padding: 10px 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #2884ed;
+}
+
+/* Section */
+section {
+  padding: 100px;
+  background: white;
+  margin: 40px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #1e90ff;
+  margin-bottom: 10px;
+}
+
+/* Danh sách kỹ năng */
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Ảnh đại diện */
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 50%;
+  width: 200px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #333;
+  color: white;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+
+
+
